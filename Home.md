@@ -7,7 +7,7 @@ Bienvenue sur la page d'accueil du Wiki AgendaBotV2 ! Ce Wiki est conçu pour vo
    - Fonctionnalités principales.
    - Technologies utilisées.
 
-2. **[Installation et Configuration](lien_vers_la_page_installation)**
+2. **[Installation et Configuration](Installation_et_configuration)**
    - Guide pas à pas pour installer les dépendances.
    - Configuration du fichier `config.yaml`.
    - Création d'un bot Discord et obtention du token.
