@@ -2,7 +2,7 @@
 
 Bienvenue sur la page d'accueil du Wiki AgendaBotV2 ! Ce Wiki est conçu pour vous guider à travers l'installation, la configuration et l'utilisation efficace d'AgendaBotV2 sur votre serveur Discord. Explorez les sections ci-dessous pour trouver des informations détaillées sur chaque aspect du bot.
 
-1. **[Introduction](lien_vers_la_page_introduction)**
+1. **[Introduction](Introduction)**
    - Objectifs du projet.
    - Fonctionnalités principales.
    - Technologies utilisées.
