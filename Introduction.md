@@ -7,7 +7,7 @@ AgendaBotV2 vise à fournir une expérience transparente pour les utilisateurs c
 
 #### Fonctionnalités Principales
 - **Affichage des Cours:** Utilisez la commande `$course` pour obtenir des détails sur les cours du jour, de demain, d'hier ou à une date spécifique.
-- **Changement de Langue:** La commande `$set_language` permet de définir la langue du bot selon vos préférences, avec la prise en charge de plusieurs langues.
+- **Changement de Langue:** La commande `$set_language` permet de définir la langue du bot selon vos préférences, avec la prise en charge de plusieurs langues (Anglais, Français). Il faut le rôle modérateur du bot.
 - **Définition du Rôle de Modérateur:** Utilisez `$setmodrole` pour définir le rôle de modérateur, garantissant une gestion efficace du bot.
 
 #### Technologies Utilisées
