@@ -1,6 +1,6 @@
 ### **Introduction**
 
-Bienvenue dans la documentation d'AgendaBotV2, un bot Discord conçu pour simplifier la gestion et la communication des informations sur les cours au sein de votre serveur Discord. Ce projet, développé en utilisant la bibliothèque discord.py, offre une solution conviviale pour accéder rapidement aux détails des cours, changer la langue du bot, et définir un rôle de modérateur pour assurer une administration efficace.
+Bienvenue dans la documentation d'AgendaBot V2, un bot Discord conçu pour simplifier la gestion et la communication des informations sur les cours au sein de votre serveur Discord. Ce projet, développé en utilisant la bibliothèque discord.py, offre une solution conviviale pour accéder rapidement aux détails des cours, changer la langue du bot, et définir un rôle de modérateur pour assurer une administration efficace.
 
 #### Objectif du Projet
 AgendaBotV2 vise à fournir une expérience transparente pour les utilisateurs cherchant des informations sur les cours, tout en offrant des fonctionnalités de personnalisation pour répondre aux besoins spécifiques de chaque serveur Discord.
